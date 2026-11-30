@@ -1,4 +1,4 @@
-**[This project has since been completed. I will be able to write up the completed REAME once I have finished exams]**
+**[This project has since been completed. I will be able to write up the completed README.md once I have finished exams]**
 
 # Inverted-pendulum drone
 
