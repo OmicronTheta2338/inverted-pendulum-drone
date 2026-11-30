@@ -1,3 +1,5 @@
+**[This project has since been completed. I will be able to write up the completed REAME once I have finished exams]**
+
 # Inverted-pendulum drone
 
 I designed and implemented a fully actuated eight-rotor drone and control stack that can swing a
